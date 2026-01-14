@@ -1,0 +1,6 @@
+@ChatAi.API_HostAddress = http://localhost:5191
+
+GET {{ChatAi.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
