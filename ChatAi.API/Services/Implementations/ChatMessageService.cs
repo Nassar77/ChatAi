@@ -10,7 +10,7 @@ public class ChatMessageService : IChatMessageService
 
     private readonly IWebHostEnvironment _webHostEnvironment;
 
-    private static readonly string ApiKey = "AIzaSyCpjr7T1PFldsK4UDWw5MiJG5WVDt7aAJc"; 
+    private static readonly string ApiKey = ""; 
     private static readonly string ApiEndpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent";
     private readonly string _jsonFilePath;
 
